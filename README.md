@@ -83,3 +83,5 @@ Quality thresholds (for example, rejection rate) can fail a run.
 Migrate to Lakeflow Declarative Pipelines (formerly Delta Live Tables)
 Add a dashboard on the Gold tables
 Add automated tests for the data quality rules
+
+
